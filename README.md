@@ -2,8 +2,6 @@
 
 A simple product table application built following the [React official tutorial - Thinking in React](https://ko.react.dev/learn/thinking-in-react).
 
-> [🛒 VIEW PRODUCT TABLE](https://product-table-mu.vercel.app)
-
 ## Getting Started
 
 ### Installation
